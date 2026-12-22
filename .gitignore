@@ -1,0 +1,40 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+venv/
+.venv/
+env/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Node.js
+node_modules/
+frontend/dist/
+npm-debug.log*
+yarn-debug.log*
+
+# Build and cache files
+.DS_Store
+Thumbs.db
+*.log
+.cache/
+coverage/
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS files
+desktop.ini

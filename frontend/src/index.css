@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+body{@apply bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100}
+.card{@apply rounded-2xl bg-white p-5 shadow-sm dark:bg-slate-900}
+.input{@apply min-w-0 rounded-lg border border-slate-300 bg-transparent px-3 py-2 dark:border-slate-700 dark:bg-slate-900}
+.btn{@apply rounded-lg bg-indigo-600 px-4 py-2 font-medium text-white transition hover:bg-indigo-700 disabled:opacity-50}
+.link{@apply text-indigo-600 dark:text-indigo-400}

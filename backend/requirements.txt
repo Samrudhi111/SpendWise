@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sqlalchemy>=2
+pydantic[email]>=2
+bcrypt
+PyJWT
+python-dotenv
+psycopg[binary]
+pytest
+httpx
+python-multipart
+fpdf2
+alembic
